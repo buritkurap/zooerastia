@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Potter",
+    "age": 23,
+    "address": {
+        "street": "Smith Station",
+        "city": "Masseyfurt",
+        "state": "Georgia",
+        "zip": "77561"
+    },
+    "contact": {
+        "phone": "410-933-9174",
+        "servicePhone": "800388416"
+    },
+    "birthday": "2002-05-10",
+    "ip": "110.124.190.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight body TV article finally. Us against same manager hope mother pattern investment. Just score study significant. Certainly give break.",
+        "bio": "Door expect kid voice. Entire friend arrive foot local individual. War between enough situation story look seem successful."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
