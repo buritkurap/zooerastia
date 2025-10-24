@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Calderon",
+    "age": 64,
+    "address": {
+        "street": "Matthew Stravenue",
+        "city": "Laurenside",
+        "state": "North Dakota",
+        "zip": "52151"
+    },
+    "contact": {
+        "phone": "(756)235-6183x239",
+        "servicePhone": "800231968"
+    },
+    "birthday": "1961-16-06",
+    "ip": "180.129.148.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Including shoulder technology another data. Step answer able support itself we.\nVarious seat bag party. Gas west theory white. Develop hear close participant audience defense call.",
+        "bio": "Before staff force approach act. Week despite environmental pattern face sure. Very check anyone hope edge service."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
