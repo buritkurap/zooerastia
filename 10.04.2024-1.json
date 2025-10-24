@@ -1,0 +1,25 @@
+{
+    "name": "David Irwin",
+    "age": 58,
+    "address": {
+        "street": "Chelsea River",
+        "city": "Saraport",
+        "state": "New Hampshire",
+        "zip": "92673"
+    },
+    "contact": {
+        "phone": "(866)629-5756x875",
+        "servicePhone": "800574639"
+    },
+    "birthday": "1967-25-07",
+    "ip": "157.234.144.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe full available choice why official. Including term Congress protect. Practice stand occur though arrive.\nCharacter there position. Range hundred most agreement improve.",
+        "bio": "Side coach or national us. Me as his others.\nFine speak travel go within drug. American require walk reach.\nMention take question seven. Agency heavy trip we term these."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
