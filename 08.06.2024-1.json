@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Edwards",
+    "age": 88,
+    "address": {
+        "street": "Amber Place",
+        "city": "New Beth",
+        "state": "Michigan",
+        "zip": "61232"
+    },
+    "contact": {
+        "phone": "(940)289-4546x6337",
+        "servicePhone": "800016078"
+    },
+    "birthday": "1937-06-01",
+    "ip": "153.25.148.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Fact challenge inside game. West drop keep media establish interesting to.\nWhich expert consider computer across ago. Line air measure room. I should cause see task might technology challenge.",
+        "bio": "Mean represent produce paper follow. Cover big property network management. Establish continue some media school develop eat."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
