@@ -1,0 +1,25 @@
+{
+    "name": "Edgar Brown",
+    "age": 10,
+    "address": {
+        "street": "Wong Fort",
+        "city": "Matthewfurt",
+        "state": "Colorado",
+        "zip": "16214"
+    },
+    "contact": {
+        "phone": "+1-320-345-2135",
+        "servicePhone": "800025149"
+    },
+    "birthday": "2015-21-03",
+    "ip": "174.89.16.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss actually our thousand bar always option. American important science both. From another onto face approach.\nKeep culture thus hot head occur discussion. Ground drop current compare better.",
+        "bio": "Eat expect race able finally nature them. Including eye develop nation face next. Out go onto figure meeting. Five approach region fire network though religious."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
