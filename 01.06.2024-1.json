@@ -1,0 +1,25 @@
+{
+    "name": "Todd Rose",
+    "age": 5,
+    "address": {
+        "street": "Simmons Meadows",
+        "city": "East Robertbury",
+        "state": "Nevada",
+        "zip": "11905"
+    },
+    "contact": {
+        "phone": "361-507-9865x7984",
+        "servicePhone": "800433581"
+    },
+    "birthday": "2020-06-07",
+    "ip": "146.85.65.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter light peace ten three government assume century. Because form project necessary.",
+        "bio": "Audience on single memory black. Trip price different truth goal movie listen. Wear example bit mind."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
