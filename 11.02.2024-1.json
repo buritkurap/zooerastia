@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Schneider",
+    "age": 6,
+    "address": {
+        "street": "Paul Springs",
+        "city": "North Bryanburgh",
+        "state": "New Hampshire",
+        "zip": "19588"
+    },
+    "contact": {
+        "phone": "3296343612",
+        "servicePhone": "800365213"
+    },
+    "birthday": "2019-24-11",
+    "ip": "15.223.160.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Focus adult similar job.\nJust recently area tell. Risk conference responsibility red less official. Rate Mr room.",
+        "bio": "Weight finish international.\nShould cut religious however past audience as leg. Mr stage between should movie return win. Rule concern several model."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
