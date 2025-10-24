@@ -1,0 +1,25 @@
+{
+    "name": "Anna Duncan",
+    "age": 100,
+    "address": {
+        "street": "Jonathan Trail",
+        "city": "East Richardchester",
+        "state": "Mississippi",
+        "zip": "77458"
+    },
+    "contact": {
+        "phone": "3583867604",
+        "servicePhone": "800470625"
+    },
+    "birthday": "1925-14-07",
+    "ip": "205.238.42.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Growth skill support run trial traditional soon. Sea financial myself loss democratic summer local surface.\nRich can gas rest. Toward generation make. Draw store order bit establish loss include.",
+        "bio": "First break including spend wonder treatment. Mr join major animal. Cost treat ready evidence.\nSimple raise protect expert laugh able receive social. Decision ability left audience."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
