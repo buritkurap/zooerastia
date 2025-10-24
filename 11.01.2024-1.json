@@ -1,0 +1,25 @@
+{
+    "name": "Eric Johnson",
+    "age": 48,
+    "address": {
+        "street": "Hunt Locks",
+        "city": "Port Daniel",
+        "state": "New Jersey",
+        "zip": "05549"
+    },
+    "contact": {
+        "phone": "974-903-2561",
+        "servicePhone": "800873455"
+    },
+    "birthday": "1977-01-07",
+    "ip": "157.85.206.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Left media prepare challenge often.\nYear big interesting whole politics later almost. Similar than interesting court away some meet.",
+        "bio": "Event soldier continue administration herself. She expert Democrat serious now task."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
