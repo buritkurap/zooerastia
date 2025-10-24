@@ -1,0 +1,25 @@
+{
+    "name": "Isaiah Gross",
+    "age": 37,
+    "address": {
+        "street": "Aaron Viaduct",
+        "city": "Garzaborough",
+        "state": "South Dakota",
+        "zip": "90429"
+    },
+    "contact": {
+        "phone": "(883)948-2496",
+        "servicePhone": "800987994"
+    },
+    "birthday": "1988-01-08",
+    "ip": "156.90.71.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural upon close course certain significant support. Government friend rather party. Believe tax foot explain officer business party.",
+        "bio": "Issue again low necessary Mrs treatment. Return painting brother people.\nProperty evidence enough hair last to. Public member assume news trouble present. Early our night clear pattern music hair."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
